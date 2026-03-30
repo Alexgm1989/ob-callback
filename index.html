@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head><title>Redirecting...</title></head>
+<body>
+<script>
+  window.location.href = "http://localhost:8765/callback" + window.location.search;
+</script>
+<p>Redirigiendo...</p>
+</body>
+</html>
+```
+
+**3.** En el repositorio → Settings → Pages → Source: `main` branch → Save
+
+**4.** En 2 minutos tendrás la URL:
+```
+https://TU-USUARIO.github.io/ob-callback
+```
+
+**5.** Esa URL es la que pones en Enable Banking como Allowed Redirect URL
+
+**6.** En `.env` actualiza:
+```
+ENABLE_BANKING_REDIRECT_URL=https://TU-USUARIO.github.io/ob-callback
